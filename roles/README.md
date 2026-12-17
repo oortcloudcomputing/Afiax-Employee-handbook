@@ -15,6 +15,7 @@ Co-founders own part of the company and lead one area each ([Co-founders](../gui
 - Chair of the board
 - Chief Executive
 - [Chief Marketing Officer](chief_marketing_officer.md): sales and marketing
+- Chief Hardware Officer: Afiax-branded devices (tablets, wearables, home monitoring), makers, registration with the Pharmacy and Poisons Board
 - Clinical lead
 - Customer success and training lead
 - Finance and fundraising lead

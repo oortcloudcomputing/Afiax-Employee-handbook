@@ -16,6 +16,7 @@ Core co-founders each lead one part of the business:
 |---|---|---|
 | Chief Executive | Lead the company; speak to DHA, SHA, counties and investors | The plan and pitch; DHA and SHA rules; board duties |
 | **Chief Marketing Officer** (sales and marketing) | Win facilities, turn trial sites into paying customers, run marketing and social media | Afiax product training; SHA claims; the sales playbook; Meta Blueprint and Google Ads certificates (free) |
+| **Chief Hardware Officer** | Afiax-branded devices (tablets, wearables, home monitoring): choose makers, samples, Pharmacy and Poisons Board registration, connect devices to Afiax | Afiax product training; the hardware brief; medical device rules in Kenya |
 | Clinical lead | Make sure Afiax fits how clinicians work; train them | Afiax clinical walkthrough; ICD-11 and KNHTS coding; DHA clinical standards |
 | Customer success and training | Get trial sites live, train their staff, keep customers | Afiax administrator training; ITIL Foundation |
 | Finance and fundraising | Books, KRA and eTIMS, bank and investor talks | The plan and model; Absa SME requirements |
